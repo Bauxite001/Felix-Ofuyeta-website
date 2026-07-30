@@ -1,0 +1,14 @@
+{
+  "title": "Felix Ofuyeta",
+  "description": "Felix Ofuyeta website",
+  "language": "en",
+  "robots": {
+    "index": true
+  },
+  "icons": {
+    "icon": "/favicon.png"
+  },
+  "openGraph": {
+    "image": "/og-image.png"
+  }
+}
